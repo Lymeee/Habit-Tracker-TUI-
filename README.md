@@ -1,3 +1,6 @@
+Realizing a TUI app isn't motivating enough at all since you never look at it will be looking into a widget lol
+
+
 # 習慣トラッカー
 
 Terminal habit tracker. Ayanami Rei inspired color palette(didn't really work well), built for kitty but works in any truecolor terminal.(didn't test)
